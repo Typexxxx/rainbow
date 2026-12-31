@@ -1,0 +1,19 @@
+.ks{position:relative;perspective:900px;touch-action:pan-y;cursor:grab;user-select:none;display:grid;place-items:center;overflow:visible}
+.ks *{box-sizing:border-box}.ks-in{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) scale(var(--s,1));transform-style:preserve-3d}
+.ks-f,.ks-s{position:absolute;inset:0;transform-style:preserve-3d;will-change:transform}
+.ks-face,.ks-face canvas{position:absolute;inset:0;width:100%;height:100%}.ks-face{transform:translateZ(18px);pointer-events:none}
+.ks-f>i{position:absolute;background:var(--edge)}
+.ks-f>.wl,.ks-f>.wr{top:0;bottom:0;width:22px}.ks-f>.wl{left:0;transform-origin:0 0;transform:translateZ(18px) rotateY(90deg)}.ks-f>.wr{right:0;transform-origin:100% 0;transform:translateZ(18px) rotateY(-90deg);filter:brightness(.6)}
+.ks-f>.wt,.ks-f>.wb{left:0;right:0;height:22px}.ks-f>.wt{top:0;transform-origin:0 0;transform:translateZ(18px) rotateX(-90deg)}.ks-f>.wb{bottom:0;transform-origin:0 100%;transform:translateZ(18px) rotateX(90deg);filter:brightness(.5)}
+.ks-f>.il,.ks-f>.ir{top:46px;bottom:46px;width:18px;filter:brightness(.75)}.ks-f>.il{left:46px;transform-origin:0 0;transform:translateZ(18px) rotateY(90deg)}.ks-f>.ir{right:46px;transform-origin:100% 0;transform:translateZ(18px) rotateY(-90deg)}
+.ks-f>.it,.ks-f>.ib{left:46px;right:46px;height:18px;filter:brightness(.6)}.ks-f>.it{top:46px;transform-origin:0 0;transform:translateZ(18px) rotateX(-90deg)}.ks-f>.ib{bottom:46px;transform-origin:0 100%;transform:translateZ(18px) rotateX(90deg)}
+.ks-sh{position:absolute;inset:4px -4px -16px 4px;background:#0009;filter:blur(18px);transform:translateZ(-6px)}
+.ks-mat{position:absolute;inset:40px;background:#f6f5f0;box-shadow:inset 3px 5px 14px #0006}
+.ks-sky{position:absolute;inset:22px;background:linear-gradient(#8fb4cf,#d5e2e8 72%,#8d9a6a 72.5%,#74824f);box-shadow:0 0 0 3px #fff,inset 2px 3px 5px #0005}
+.ks-s i{position:absolute}.cap,.box,.post{position:absolute;transform-style:preserve-3d}
+.cap{left:88px;top:88px;width:184px;height:46px;background:#b3231b;clip-path:polygon(9% 0,30% 0,33% 33%,95% 40%,100% 100%,0 100%)}
+.cap2{position:absolute;inset:3px 5px 2px;background:#f0b81e;clip-path:polygon(9.5% 0,29.5% 0,32.5% 35%,94.5% 42%,99% 100%,1% 100%)}.cap2 svg{position:absolute;left:18px;top:2px;width:38px}.cap2 b{position:absolute;left:62px;bottom:0;font:700 22px/24px "Bookman Old Style","Times New Roman",serif;color:#211a12;white-space:nowrap}
+.led{left:72px;top:132px;width:216px;height:76px;background:#2a2826;transform:translateZ(11px)}.led canvas{position:absolute;inset:3px;width:210px;height:70px}
+.pan{left:82px;top:212px;width:196px;height:74px;background:#b3231b;transform:translateZ(7px)}.pan>div{position:absolute;inset:4px;background:#12392f;color:#fbf6e6;text-align:center;font-family:"Times New Roman",serif}.pan b{display:block;font:italic 700 33px/36px "Times New Roman",serif}.pan span{font-size:21px;line-height:24px}
+.box .l,.box .r{top:0;bottom:0;width:22px;background:#4a1512}.box .l{left:0;transform-origin:0 0;transform:rotateY(90deg)}.box .r{right:0;transform-origin:100% 0;transform:rotateY(-90deg);filter:brightness(.7)}.box .bt{left:0;right:0;bottom:0;height:22px;background:#3a0f0c;transform-origin:0 100%;transform:rotateX(90deg)}.led .l,.led .r,.led .bt{background:#1c1b1a}
+.post{top:284px;width:9px;height:56px;background:linear-gradient(90deg,#5a4a3a,#2c241c)}.post.p1{left:112px}.post.p2{left:238px}
